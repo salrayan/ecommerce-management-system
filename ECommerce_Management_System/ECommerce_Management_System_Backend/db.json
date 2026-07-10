@@ -1,0 +1,104 @@
+{
+  "users": [
+    {
+      "id": "101",
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "role": "admin",
+      "password": "admin@123"
+    },
+    {
+      "id": "sozu8t5J9V0",
+      "username": "rayan",
+      "email": "rayan@gmail.com",
+      "password": "rayan@123",
+      "role": "user"
+    }
+  ],
+  "cart": [
+    {
+      "userId": "soZlrhV_zzw",
+      "productId": null,
+      "p_name": "Nike ",
+      "p_desc": "this is shoe",
+      "p_image": "https://www.campusshoes.com/cdn/shop/files/LEVEL_LEVEL_WHT-L.GRY_07_831c7a2c-ff1b-4011-9268-b11f984219c6.webp?v=1757580207",
+      "p_price": "1799",
+      "quantity": 1,
+      "id": "7e9fNEHHYkE"
+    },
+    {
+      "userId": "soZlrhV_zzw",
+      "productId": null,
+      "p_name": "IPHONE",
+      "p_desc": "this is mobile",
+      "p_image": "https://suprememobiles.in/cdn/shop/files/7_9653b5f3-4e40-4179-b928-af9534420098.webp?v=1769867213",
+      "p_price": "49000",
+      "quantity": 1,
+      "id": "zncP675JAp0"
+    },
+    {
+      "userId": "44L-wiyrVrA",
+      "productId": "qQRzZKlAqoc",
+      "p_name": "t Shirt",
+      "p_desc": "this is t shirt",
+      "p_image": "https://chriscross.in/cdn/shop/files/ChrisCross100_CottonOliveGreenMensTShirt.jpg?v=1748250204&width=2048",
+      "p_price": "500",
+      "quantity": 1,
+      "id": "iA2SbII4Zzo"
+    },
+    {
+      "userId": "101",
+      "productId": null,
+      "p_name": "IPHONE",
+      "p_desc": "this is mobile",
+      "p_image": "https://suprememobiles.in/cdn/shop/files/7_9653b5f3-4e40-4179-b928-af9534420098.webp?v=1769867213",
+      "p_price": "49000",
+      "quantity": 1,
+      "id": "0tDt10tLSpw"
+    },
+    {
+      "userId": "101",
+      "productId": null,
+      "p_name": "Nike ",
+      "p_desc": "this is shoe",
+      "p_image": "https://www.campusshoes.com/cdn/shop/files/LEVEL_LEVEL_WHT-L.GRY_07_831c7a2c-ff1b-4011-9268-b11f984219c6.webp?v=1757580207",
+      "p_price": "1799",
+      "quantity": 1,
+      "id": "dQfyFKnczKc"
+    },
+    {
+      "userId": "101",
+      "productId": null,
+      "p_name": "IPHONE",
+      "p_desc": "this is mobile",
+      "p_image": "https://suprememobiles.in/cdn/shop/files/7_9653b5f3-4e40-4179-b928-af9534420098.webp?v=1769867213",
+      "p_price": "49000",
+      "quantity": 1,
+      "id": "7y5k0O4nidU"
+    }
+  ],
+  "products": [
+    {
+      "p_name": "t Shirt Nike",
+      "p_desc": "this is t shirt",
+      "p_image": "https://chriscross.in/cdn/shop/files/ChrisCross100_CottonOliveGreenMensTShirt.jpg?v=1748250204&width=2048",
+      "p_price": "500",
+      "id": "qQRzZKlAqoc"
+    },
+    {
+      "p_name": "TSHIRT",
+      "p_desc": "This is Tshirt",
+      "p_image": "https://imagescdn.pantaloons.com/img/app/product/1/1001046-13661462.jpg?auto=format&w=450",
+      "p_price": "599",
+      "id": "AzMsP3svaCU"
+    },
+    {
+      "p_name": "shoe Nike",
+      "p_desc": "this is shoe",
+      "p_image": "https://www.campusshoes.com/cdn/shop/files/LEVEL_LEVEL_WHT-L.GRY_07_831c7a2c-ff1b-4011-9268-b11f984219c6.webp?v=1757580207",
+      "p_price": "1799",
+      "id": "hjlvR4NThuQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
